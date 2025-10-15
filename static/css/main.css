@@ -1,0 +1,119 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: #f4f7fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.calculator-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+}
+
+.calculator-screen {
+  width: 100%;
+  min-height: 60px;
+  background: #10182b;
+  color: #fff;
+  font-size: 2.5rem;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 20px;
+  box-sizing: border-box;
+  font-variant-numeric: tabular-nums;
+}
+
+.calculator-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-template-rows: repeat(5, 60px);
+  gap: 12px;
+  grid-template-areas:
+    "c b div mul"
+    "n7 n8 n9 sub"
+    "n4 n5 n6 add"
+    "n1 n2 n3 eq"
+    "n0 n0 dot eq";
+}
+
+.btn-calc[style*="grid-area: c"] { grid-area: c; }
+.btn-calc[style*="grid-area: b"] { grid-area: b; }
+.btn-calc[style*="grid-area: div"] { grid-area: div; }
+.btn-calc[style*="grid-area: mul"] { grid-area: mul; }
+.btn-calc[style*="grid-area: sub"] { grid-area: sub; }
+.btn-calc[style*="grid-area: add"] { grid-area: add; }
+.btn-calc[style*="grid-area: eq"] { grid-area: eq; }
+.btn-calc[style*="grid-area: n7"] { grid-area: n7; }
+.btn-calc[style*="grid-area: n8"] { grid-area: n8; }
+.btn-calc[style*="grid-area: n9"] { grid-area: n9; }
+.btn-calc[style*="grid-area: n4"] { grid-area: n4; }
+.btn-calc[style*="grid-area: n5"] { grid-area: n5; }
+.btn-calc[style*="grid-area: n6"] { grid-area: n6; }
+.btn-calc[style*="grid-area: n1"] { grid-area: n1; }
+.btn-calc[style*="grid-area: n2"] { grid-area: n2; }
+.btn-calc[style*="grid-area: n3"] { grid-area: n3; }
+.btn-calc[style*="grid-area: n0"] { grid-area: n0; }
+.btn-calc[style*="grid-area: dot"] { grid-area: dot; }
+
+.btn-calc {
+  background: #f4f7fa;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  color: #222;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+.btn-calc:active {
+  background: #e2e6ea;
+}
+.btn-calc[data-op] {
+  background: #f0f1f6;
+  color: #3b3b3b;
+}
+.btn-calc.btn-equals {
+  background: #2979ff;
+  color: #fff;
+  grid-row: 5;
+  grid-column: 4;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(41,121,255,0.15);
+}
+.btn-calc.btn-equals:active {
+  background: #1565c0;
+}
+.btn-calc#clear {
+  background: #f0f1f6;
+  color: #e53935;
+  font-weight: bold;
+}
+.btn-calc#backspace {
+  background: #f0f1f6;
+  color: #222;
+}
+.btn-calc:focus {
+  outline: 2px solid #2979ff;
+}

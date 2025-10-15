@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Manejo de formularios</title>
+        <link rel="stylesheet" href="/static/css/main.css" />
+      </head>
+      <body>
+        <main>
+          <div class="calculator-container">
+            <div class="calculator">
+              <div class="calculator-screen" id="calcScreen">0</div>
+              <div class="calculator-buttons">
+                <button class="btn-calc" id="clear" style="grid-area: c;">C</button>
+                <button class="btn-calc" id="backspace" style="grid-area: b;">⌫</button>
+                <button class="btn-calc" data-op="/" style="grid-area: div;">÷</button>
+                <button class="btn-calc" data-num="7" style="grid-area: n7;">7</button>
+                <button class="btn-calc" data-num="8" style="grid-area: n8;">8</button>
+                <button class="btn-calc" data-num="9" style="grid-area: n9;">9</button>
+                <button class="btn-calc" data-op="*" style="grid-area: mul;">×</button>
+                <button class="btn-calc" data-num="4" style="grid-area: n4;">4</button>
+                <button class="btn-calc" data-num="5" style="grid-area: n5;">5</button>
+                <button class="btn-calc" data-num="6" style="grid-area: n6;">6</button>
+                <button class="btn-calc" data-op="-" style="grid-area: sub;">-</button>
+                <button class="btn-calc" data-num="1" style="grid-area: n1;">1</button>
+                <button class="btn-calc" data-num="2" style="grid-area: n2;">2</button>
+                <button class="btn-calc" data-num="3" style="grid-area: n3;">3</button>
+                <button class="btn-calc" data-op="+" style="grid-area: add;">+</button>
+                <button class="btn-calc" data-num="0" style="grid-area: n0;">0</button>
+                <button class="btn-calc" data-num="." style="grid-area: dot;">.</button>
+                <button class="btn-calc btn-equals" id="equals" style="grid-area: eq;">=</button>
+              </div>
+            </div>
+          </div>
+        </main>
+        <script src="/static/js/input.js"></script>
+      </body>
+    </html>
